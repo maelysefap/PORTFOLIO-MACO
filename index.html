@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MACO – Maëlys VENANT</title>
+  <meta name="description" content="Portfolio de Maëlys VENANT, étudiante en communication à l’EFAP Bordeaux : stages, projets créatifs et événementiels."/>
+  <meta property="og:title" content="MACO – Maëlys VENANT"/>
+  <meta property="og:description" content="Portfolio de Maëlys VENANT, étudiante en communication à l’EFAP Bordeaux : stages, projets créatifs et événementiels."/>
+  <meta property="og:type" content="website"/>
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"/>
+  <link rel="icon" type="image/png" sizes="512x512" href="favicon.png"/>
+  <link rel="apple-touch-icon" href="apple-touch-icon.png"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Chelsea+Market&display=swap" rel="stylesheet"/>
+</head>
+<body class="page-enter splash-active">
+
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo" data-link>
+      <img src="logo_maco.png" alt="MACO" class="nav-logo-img"/>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link active" data-link>Accueil</a></li>
+      <li><a href="experiences.html" class="nav-link" data-link>Expériences</a></li>
+      <li><a href="formation.html" class="nav-link" data-link>Formation</a></li>
+      <li><a href="profil.html" class="nav-link" data-link>Profil</a></li>
+      <li><a href="contact.html" class="nav-link" data-link>Contact</a></li>
+    </ul>
+    <button class="nav-burger" aria-label="Menu" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="splash" id="splash" aria-hidden="true">
+    <div class="splash-logo-wrap">
+      <img src="logo_maco.png" alt="" class="splash-logo"/>
+    </div>
+  </div>
+
+  <section class="section hero-section">
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-eyebrow">Portfolio</p>
+        <h1 class="hero-name">Maëlys<br><span class="hero-lastname">VENANT</span></h1>
+        <p class="hero-bio">Bonjour, moi c’est Maëlys ! J’ai 20 ans et je suis en 3ᵉ année à l’EFAP Bordeaux, l’école des nouveaux métiers de la communication. Passionnée par la communication et l’événementiel, j’aime travailler sur des projets créatifs et développer de nouvelles idées.</p>
+        <p class="hero-bio">En septembre 2027, j’intégrerai le Master 1 Événementiel, Influence &amp; Communication Responsable. Je recherche une alternance de 2 ans (3 semaines en entreprise / 1 semaine à l’école) pour mettre en pratique mon savoir-faire, continuer à monter en compétences et m’investir pleinement dans les projets de l’entreprise.</p>
+        <p class="hero-bio">Curieuse, dynamique et organisée, j’aime relever de nouveaux défis. Je serais ravie d’échanger avec vous sur mon parcours et mes motivations !</p>
+        <a href="profil.html" class="btn btn-primary" data-link>Voir mon profil</a>
+      </div>
+      <div class="hero-photo photo-cutout">
+        <img src="photo-maelys.png" alt="Portrait de Maëlys VENANT"/>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider">
+    <div class="divider-line"></div>
+    <span class="divider-label">Mes expériences</span>
+    <div class="divider-line"></div>
+  </div>
+
+  <section class="section projets-section">
+    <div class="projets-grid projets-grid--3">
+      <a href="stage-beam.html" class="projet-card" data-link aria-label="Stage chez BEAM">
+        <div class="projet-img" style="background-image:url('img/stages/beam-1.jpg')"></div>
+        <div class="projet-hover-overlay">
+          <p class="projet-hover-title">Stage chez BEAM</p>
+          <p class="projet-hover-desc">Assistante évènementiel</p>
+        </div>
+      </a>
+      <a href="stage-belleiloise.html" class="projet-card" data-link aria-label="Stage à la belle-iloise">
+        <div class="projet-img" style="background-image:url('img/stages/belleiloise-3.jpg')"></div>
+        <div class="projet-hover-overlay">
+          <p class="projet-hover-title">Stage à la belle-iloise</p>
+          <p class="projet-hover-desc">Chargée de communication digitale</p>
+        </div>
+      </a>
+      <a href="stage-sdeeg.html" class="projet-card" data-link aria-label="Stage au SDEEG">
+        <div class="projet-img" style="background-image:url('img/stages/sdeeg-1.jpg')"></div>
+        <div class="projet-hover-overlay">
+          <p class="projet-hover-title">Stage au SDEEG</p>
+          <p class="projet-hover-desc">Chargée de communication 360</p>
+        </div>
+      </a>
+    </div>
+    <div class="projets-more">
+      <a href="experiences.html" class="btn btn-outline" data-link>Voir toutes mes expériences</a>
+    </div>
+  </section>
+
+  <div class="section-divider">
+    <div class="divider-line"></div>
+    <span class="divider-label">Mes projets</span>
+    <div class="divider-line"></div>
+  </div>
+
+  <section class="section projets-section">
+    <div class="projets-grid projets-grid--3">
+      <a href="projet-sein-d-esprit.html" class="projet-card" data-link aria-label="Voir le projet Sein d’Esprit">
+        <div class="projet-img projet-img--logo" style="background-image:url('img/projets-logos/sein-d-esprit.jpg')"></div>
+        <div class="projet-hover-overlay">
+          <p class="projet-hover-title">Sein d’Esprit</p>
+          <p class="projet-hover-desc">Création d’un cabinet mobile de dépistage</p>
+        </div>
+      </a>
+      <a href="projet-umaine.html" class="projet-card" data-link aria-label="Voir le projet Umaine">
+        <div class="projet-img projet-img--logo" style="background-image:url('img/projets-logos/umaine.jpg')"></div>
+        <div class="projet-hover-overlay">
+          <p class="projet-hover-title">Umaine</p>
+          <p class="projet-hover-desc">Stratégie de lancement</p>
+        </div>
+      </a>
+      <a href="projet-unfollow.html" class="projet-card" data-link aria-label="Voir le projet Unfollow">
+        <div class="projet-img projet-img--logo" style="background-image:url('img/projets-logos/unfollow.jpg')"></div>
+        <div class="projet-hover-overlay">
+          <p class="projet-hover-title">Unfollow</p>
+          <p class="projet-hover-desc">Création d’une web-série</p>
+        </div>
+      </a>
+    </div>
+    <div class="projets-more">
+      <a href="experiences.html#projets" class="btn btn-outline" data-link>Voir tous mes projets</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <img src="logo_maco.png" alt="MACO" class="footer-logo-img"/>
+      <div class="footer-info">
+        <a href="mailto:maelysvenant@gmail.com" class="footer-link">maelysvenant@gmail.com</a>
+        <span class="footer-sep">·</span>
+        <a href="tel:0768614849" class="footer-link">07 68 61 48 49</a>
+        <span class="footer-sep">·</span>
+        <span>Bordeaux / Brest</span>
+        <span class="footer-sep">·</span>
+        <a href="https://www.linkedin.com/in/maelys-venant" target="_blank" rel="noopener" class="footer-link">LinkedIn</a>
+      </div>
+      <span class="footer-copy">© 2026 Maëlys VENANT</span>
+    </div>
+  </footer>
+
+  <script src="nav.js"></script>
+</body>
+</html>
